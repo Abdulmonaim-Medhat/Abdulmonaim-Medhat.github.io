@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdulmonaim Medhat Ali | Infrastructure and DevOps</title>
+<meta name="description" content="Software delivery and infrastructure engineer moving into DevOps/SRE.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&family=IBM+Plex+Sans+Condensed:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f3f7f9;--ink:#102a3a;--soft:#4c6472;--line:#c7d6de;--blue:#0a66c2;--orange:#d9690b;--green:#188552;--slate:#6b7c88}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1f2a;--ink:#e6f0f5;--soft:#9fb6c3;--line:#294352;--blue:#5aa9ff;--orange:#ff9b45;--green:#4fcb8d;--slate:#9aabb6}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 "IBM Plex Sans",system-ui,sans-serif}
+main{max-width:46rem;margin:auto;padding:1.5rem}
+h1,h2{font-family:"IBM Plex Sans Condensed",system-ui,sans-serif;line-height:1.05}
+h1{font-size:clamp(2.6rem,10vw,4.8rem);margin:3rem 0 1rem}
+h2{font-size:1.8rem;margin:3.5rem 0 1.2rem}
+h3{font-size:1.1rem;margin:0}
+p{margin:.4rem 0}small{color:var(--soft);font-size:.9rem}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--orange)}
+nav{display:flex;flex-wrap:wrap;gap:1.2rem;margin-top:1.5rem}
+ol{list-style:none;margin:0;padding:0}
+li{position:relative;padding:0 0 1.8rem 2rem;border-left:4px solid var(--c)}
+li:last-child{padding-bottom:0}
+li::before{content:"";position:absolute;left:-10px;top:.3rem;width:16px;height:16px;border-radius:50%;background:var(--bg);border:4px solid var(--c)}
+dl{display:grid;grid-template-columns:9rem 1fr;gap:.6rem 1rem}
+dt{font-weight:700}dd{margin:0}
+@media (max-width:30rem){dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:.8rem}}
+footer{margin:4rem 0 1rem;border-top:1px solid var(--line);padding-top:1rem}
+.me{width:9rem;height:9rem;border-radius:50%;object-fit:cover;margin-top:1.5rem;border:4px solid var(--blue)}
+h1{margin-top:1rem}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.8rem}
+figure{margin:0}figure img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;display:block}
+figcaption{font-size:.85rem;color:var(--soft);margin-top:.3rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img class="me" src="img/me.jpg" alt="Abdulmonaim Medhat Ali">
+  <h1>Abdulmonaim<br>Medhat Ali</h1>
+  <p>Software delivery and infrastructure engineer moving into DevOps/SRE. I build datacenter networks for telecom operators, and I automate and monitor what runs on them.</p>
+  <nav>
+    <a href="#project">Lab project</a>
+    <a href="#path">Experience</a>
+    <a href="https://github.com/Abdulmonaim-Medhat">GitHub</a>
+    <a href="https://hub.docker.com/u/abdulmonaimmedhat">Docker Hub</a>
+  </nav>
+</header>
+
+<section id="project">
+  <h2>Voting app, from container to cluster</h2>
+  <p>A personal learning project, built solo over about two weeks, with an Al-Ahly vs El-Zamalek derby theme.</p>
+  <dl>
+    <dt>App</dt><dd>PostgreSQL in Docker, multi-container Docker Compose</dd>
+    <dt>Delivery</dt><dd>GitHub Actions with a self-hosted runner</dd>
+    <dt>Infrastructure</dt><dd>Terraform on AWS (VPC, EC2, IAM, Budgets), Ansible</dd>
+    <dt>Cluster</dt><dd>3-node Kubernetes (kubeadm, Flannel)</dd>
+    <dt>Monitoring</dt><dd>Prometheus, Grafana, node-exporter</dd>
+  </dl>
+  <p><a href="https://github.com/Abdulmonaim-Medhat/voting-app">Read the code on GitHub</a></p>
+</section>
+
+<section>
+  <h2>In the datacenter</h2>
+  <div class="photos"><figure><img src="img/rack-selfie.jpg" alt="On site with the switches" loading="lazy"><figcaption>On site with the switches</figcaption></figure><figure><img src="img/rack.jpg" alt="Server and fibre cabling" loading="lazy"><figcaption>Server and fibre cabling</figcaption></figure></div>
+</section>
+
+<section id="path">
+  <h2>Experience</h2>
+  <ol>
+    <li style="--c:var(--blue)">
+      <h3>Technical team leader, Mauritania</h3>
+      <small>Huawei, June 2026 to present</small>
+      <p>Online charging system delivery for two operators, including network, firewall and remote access setup.</p>
+    </li>
+    <li style="--c:var(--orange)">
+      <h3>Technical team leader, Comoros</h3>
+      <small>Huawei, October 2025 to May 2026</small>
+      <p>Recovered a schedule hit by a three-week power and customs delay, avoiding a customer penalty.</p>
+    </li>
+    <li style="--c:var(--green)">
+      <h3>Technical team leader, Cameroon</h3>
+      <small>Huawei, May to October 2025</small>
+      <p>Took on the DR site hardware and network setup myself when no subcontractor was available. Built Prometheus and Grafana monitoring to track devices through power instability.</p>
+    </li>
+    <li style="--c:var(--slate)">
+      <h3>Infrastructure engineer, Egypt</h3>
+      <small>Huawei, October 2024 to April 2025</small>
+      <p>Hardware, iBMC, RAID and network setup for a billing system upgrade serving over 30 million subscribers.</p>
+    </li>
+    <li style="--c:var(--slate)">
+      <h3>Rashideen Egypt for Trade Company</h3>
+      <small>Before Huawei</small>
+      <p>Migrated about 25 VMs to Azure. When the CrowdStrike outage hit during the SAP migration weekend, applied the fix across the Windows servers and finished the move.</p>
+    </li>
+  </ol>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <dl>
+    <dt>Linux</dt><dd>RHEL, CentOS, Fedora, Debian, Ubuntu, SUSE</dd>
+    <dt>Networking</dt><dd>Huawei datacenter fabrics, firewalls, IPsec VPN</dd>
+    <dt>DevOps</dt><dd>Docker, Kubernetes, Terraform, Ansible, AWS</dd>
+    <dt>Languages</dt><dd>Arabic, English, French</dd>
+    <dt>Studying for</dt><dd>CKA and CKS</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Outside the rack</h2>
+  <div class="photos"><figure><img src="img/mountains.jpg" alt="Above the valley" loading="lazy"><figcaption>Above the valley</figcaption></figure><figure><img src="img/forest.jpg" alt="Under a forest giant" loading="lazy"><figcaption>Under a forest giant</figcaption></figure><figure><img src="img/river.jpg" alt="By the river" loading="lazy"><figcaption>By the river</figcaption></figure></div>
+</section>
+
+<footer>
+  <p>Find me on <a href="https://github.com/Abdulmonaim-Medhat">GitHub</a>.</p>
+</footer>
+</main>
+</body>
+</html>
